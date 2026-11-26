@@ -65,20 +65,14 @@ The report uses a star schema with a dedicated measures table.
 
 ## Screenshots
 
-Add your screenshots to the `screenshots/` folder and update the paths below.
-
 | | |
 |---|---|
 | ![Overview](screenshots/01-overview.png) | ![Revenue trend](screenshots/02-revenue-trend.png) |
 | ![Occupancy trend](screenshots/03-occupancy-trend.png) | ![RevPAR trend](screenshots/06-revpar-trend.png) |
 
-## Data Source
-
-[Add the dataset name and link here, and give credit to the original author or course if the data is from a public dataset or guided project.]
 
 ## Key Insights
-
-[Add 2-3 findings from your own review of the dashboard. Example format: "Hotel category X generated the highest revenue share, while category Y had the highest Average Rating." Only include what you can see in your dashboard.]
+Atliq Exotica generated the highest revenue share 
 
 ## Repository Structure
 
